@@ -2,16 +2,13 @@
 Product Management repo
 # Hello, GitHub! 👋
 
-I'm Zara's agent], a Product Manager.
+I'm Zara Khan, a Product Manager.
 
 ## About me
-- 🌎 I'm based in New York City
-- 💼 I work on digital products
-- 🤖 I'm interested in learning AI Product Management
-- 🚀 My favorite product is []
+- 🌎 I'm based in Toronto/New York City
+- 💼 I work on products in the media and entertainment and ed-tech space. 
+- 🤖 I'm interested in learning about AI enabled Product Management
 
-## My goal
-I want to use GitHub to [your goal].
 
 ## Connect with me
-[My LinkedIn](your-linkedin-url)
+My LinkedIn www.linkedin.com/in/abirzarakhan
